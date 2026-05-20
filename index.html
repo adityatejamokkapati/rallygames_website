@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RetroRally Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="side-tag side-tag-left">Player One</div>
+  <div class="side-tag side-tag-right">Book Now</div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#" class="logo">Retro<span>Rally</span> Games</a>
+      <nav class="nav">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact" class="nav-cta">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-shell">
+        <p class="section-kicker">Custom arcade moments for real-world events</p>
+        <h1>Retro play, made for the room.</h1>
+        <p class="hero-text">
+          RetroRally Games creates custom bite-sized web arcade games for parties,
+          weddings, and corporate events. Guests scan a QR code and play instantly
+          on their phones. No app. No download. Just the game.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book Your Game</a>
+          <a href="#packages" class="btn btn-secondary">Play Live Demo</a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-chip hero-chip-left">1UP</div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="screen-labels">
+                <span>RetroRally</span>
+                <span>Live 12,840</span>
+              </div>
+              <div class="phone-stage">
+                <div class="stage-header">
+                  <span>Tonight's Mode</span>
+                  <span>Party Sprint</span>
+                </div>
+                <div class="stage-scoreboard">
+                  <div class="score-pill">
+                    <strong>248</strong>
+                    <span>Players Joined</span>
+                  </div>
+                  <div class="score-pill">
+                    <strong>03:12</strong>
+                    <span>Avg. Session</span>
+                  </div>
+                </div>
+                <div class="stage-banner">
+                  <span class="banner-label">Live Event Game</span>
+                  <p>Custom visuals, instant play, and a leaderboard guests keep checking.</p>
+                </div>
+              </div>
+              <div class="qr-card">
+                <p>Scan To Play</p>
+                <div class="qr-grid" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-chip hero-chip-right">High Score</div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="curve-divider">
+          <span>01</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section">
+      <div class="container section-intro">
+        <p class="section-kicker">How It Works</p>
+        <h2>Three steps to a live event game.</h2>
+      </div>
+      <div class="container cards-grid">
+        <article class="card">
+          <span class="card-index">01</span>
+          <h3>Choose a Theme</h3>
+          <p>Select the party mood, event story, or brand angle you want the game to carry.</p>
+        </article>
+        <article class="card">
+          <span class="card-index">02</span>
+          <h3>We Customize It</h3>
+          <p>We build the visuals, scoring, and details so the game feels tailored to your event.</p>
+        </article>
+        <article class="card">
+          <span class="card-index">03</span>
+          <h3>Scan &amp; Play</h3>
+          <p>Guests scan the QR code on-site and jump into the experience on their phones in seconds.</p>
+        </article>
+      </div>
+      <div class="container">
+        <div class="curve-divider curve-divider-small">
+          <span>02</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section">
+      <div class="container section-intro">
+        <p class="section-kicker">Packages</p>
+        <h2>Built for birthdays, weddings, and branded events.</h2>
+      </div>
+      <div class="container cards-grid">
+        <article class="card">
+          <span class="package-type">Birthdays</span>
+          <h3>Casual Bash</h3>
+          <p>A fast, playful custom mini-game designed for easy guest participation and party energy.</p>
+        </article>
+        <article class="card card-featured">
+          <span class="package-type">Weddings</span>
+          <h3>Milestone Rally</h3>
+          <p>A more personalized game setup with live leaderboard moments woven into the celebration.</p>
+        </article>
+        <article class="card">
+          <span class="package-type">Brands</span>
+          <h3>Corporate Custom</h3>
+          <p>A branded game format with logo integration, audience analytics, and campaign-ready polish.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <div class="container contact-layout">
+        <div class="section-intro contact-copy">
+          <p class="section-kicker">Book Your Event</p>
+          <h2>Tell us the date. We will build the game around it.</h2>
+        </div>
+        <form class="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="event-type">Event Type</label>
+            <input type="text" id="event-type" name="event-type" placeholder="Birthday, wedding, corporate" />
+          </div>
+          <div class="form-row">
+            <label for="event-date">Event Date</label>
+            <input type="date" id="event-date" name="event-date" />
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const glyphs = ["#", "#", "#", "0", "1", "2", "4", "7", "8", "9"];
+      let lastX = 0;
+      let lastY = 0;
+      let lastSpawn = 0;
+
+      const spawnTrail = (x, y) => {
+        const trail = document.createElement("span");
+        trail.className = "cursor-trail";
+        trail.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+        trail.style.left = x + "px";
+        trail.style.top = y + "px";
+        trail.style.setProperty("--drift-x", (Math.random() * 36 - 18).toFixed(2) + "px");
+        trail.style.setProperty("--drift-y", (-28 - Math.random() * 30).toFixed(2) + "px");
+        trail.style.setProperty("--trail-rotate", (Math.random() * 22 - 11).toFixed(2) + "deg");
+        document.body.appendChild(trail);
+
+        window.setTimeout(function () {
+          trail.remove();
+        }, 720);
+      };
+
+      window.addEventListener("pointermove", function (event) {
+        const now = performance.now();
+        const deltaX = event.clientX - lastX;
+        const deltaY = event.clientY - lastY;
+        const distance = Math.hypot(deltaX, deltaY);
+
+        if (now - lastSpawn < 28 || distance < 10) {
+          return;
+        }
+
+        lastX = event.clientX;
+        lastY = event.clientY;
+        lastSpawn = now;
+        spawnTrail(event.clientX, event.clientY);
+      });
+    })();
+  </script>
+</body>
+</html>
